@@ -10,16 +10,11 @@ import java.sql.Statement;
 import java.util.ArrayList;
 import java.util.List;
 
-
 public class ServiceBookingDao {
 
-
-    private static final String URL = System.getenv().getOrDefault(
-            "SERVICE_DB_URL", "jdbc:mysql://localhost:3306/vehicle_service_db");
-    private static final String USER = System.getenv().getOrDefault(
-            "SERVICE_DB_USER", "root");
-    private static final String PASSWORD = System.getenv().getOrDefault(
-            "SERVICE_DB_PASSWORD", "R1v2c3n4l5l6#");
+    private static final String URL = "jdbc:mysql://localhost:3306/vehicle_service_db";
+    private static final String USER = "root";
+    private static final String PASSWORD = "#";
 
     public int insertBooking(ServiceBooking booking) throws SQLException {
         String sql = "INSERT INTO service_booking " +

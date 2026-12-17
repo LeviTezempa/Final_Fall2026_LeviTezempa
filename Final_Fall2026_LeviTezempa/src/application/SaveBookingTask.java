@@ -1,6 +1,7 @@
 package application;
 
 import java.sql.SQLException;
+
 import javafx.application.Platform;
 
 public class SaveBookingTask implements Runnable {
